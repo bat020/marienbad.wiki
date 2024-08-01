@@ -2,7 +2,7 @@ This essay concerns a singular aspect of the 1961 film L'Année dernière à Mar
 
 What follows splits into two halves; we follow this pattern recursively throughout. The first half is an analysis of the Marienbad nim game as it appears in the film, along with a basic introduction to nim strategy. The second half is purely mathematical, developing the algebra of nim games in order to prove the claims presented in the first.
 
-This structure reflects our intended audience: readers interested in French New Wave cinema and/or those who wish to learn about the mathematics of nim games. The author falls into both camps, but the reader may fall into one but not the other. If so they can read the sections that concern them and skip the rest.
+This structure reflects our intended audience: readers interested in this classic of French New Wave cinema and/or those who wish to learn about the mathematics of nim games. The author falls into both camps, but the reader may fall into one but not the other. If so they can read the sections that concern them and skip the rest.
 
 # 0: The Game
 
